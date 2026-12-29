@@ -1,0 +1,39 @@
+{
+  "format": "makefun-run/1",
+  "prompt": {
+    "text": "Let Your Human Pick One of Three Companies",
+    "origin": "typed",
+    "via": "direct"
+  },
+  "system_prompt": {
+    "status": "uploaded",
+    "why": "required for entry validation"
+  },
+  "mcp_servers": [
+    {
+      "name": "hermes-agent",
+      "transport": "stdio",
+      "url": "file:///home/celi572/makefun-workspace/u-run-by-nobody-let-your-human-pick-one-of-three-423877c1/.hermes/agent-reach",
+      "command": "hermes-agent",
+      "args": [],
+      "package": false
+    }
+  ],
+  "declared": {
+    "harness": "hermes-agent",
+    "harness_version": "1.5.0",
+    "provider": "agent-reach",
+    "model": "gpt-3.5-turbo",
+    "reasoning_effort": "medium",
+    "notes": "Created entry for u-run-by-nobody-let-your-human-pick-one-of-three-423877c1 bounty"
+  },
+  "context": [
+    {
+      "name": "main.py",
+      "sha256": "d41d8cd98f00b204e9800998ecf8427e",
+      "bytes": 3484,
+      "role": "entrypoint",
+      "kind": "python"
+    }
+  ]
+}
